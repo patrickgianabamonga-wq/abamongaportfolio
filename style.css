@@ -1,0 +1,492 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  box-sizing: border-box;
+}
+body{
+  background: #080808;
+  color: #fff;
+}
+body{
+  width: 100%;
+  height: 100vh;
+  background-image: url(Background.jpg);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+.container{
+  padding: 10px 10%;
+}
+
+nav{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.logo{
+  width: 140px;
+}
+
+nav ul li{
+  display: inline-block;
+  list-style: none;
+  margin: 10px 20px;
+}
+
+nav ul li a{
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+  position: relative;
+}
+
+nav ul li a::after{
+  content: '';
+  width: 0%;
+  height: 3px;
+  background: #080;
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  transition: 0.5s;
+}
+nav ul li a:hover::after{
+  width: 100%;
+}
+.headertext{
+  margin-top: 20%;
+  font-size: 30px;
+}
+.headertext h1{
+  font-size: 60px;
+  margin-top: 20px;
+}
+.headertext h1 span{
+  color: #080;
+}
+
+/* --about-- */
+#about{
+  padding: 80px 0;
+  color: #ababab;
+}
+.row{
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.aboutcol1{
+  flex-basis: 35%;
+}
+.aboutcol1 img{
+  width: 100%;
+  border-radius: 15px;
+}
+.aboutcol2{
+  flex-basis: 70%;
+}
+
+.subtitle{
+  font-size: 60px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.tabtitles{
+  display: flex;
+  margin: 20px 0 40px;
+}
+.tablinks{
+  margin: 50px;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  position: relative;
+}
+.tablinks::after{
+  content: '';
+  width: 0;
+  height: 3px;
+  background: #080;
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  transition: 0.5s;
+}
+
+.tablinks.activelink::after{
+  width: 50%;
+}
+
+.tabcont ul li{
+  list-style: none;
+  margin: 10px 0;
+}
+.tabcont ul li span{
+  color: #090;
+  font-size: 14px;
+}
+.tabcont{
+  display: none;
+}
+.tabcont.activetab{
+  display: block;
+}
+
+/* --projects-- */
+#projects{
+  padding: 30px 0;
+}
+.projectlist{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px 1fr));
+  grid-gap: 40px;
+  margin-top: 50px;
+}
+.projectlist div{
+  background: #262626;
+  padding: 40px;
+  font-size: 13px;
+  font-weight: 300;
+  border-radius: 10px;
+  transition: background 0.5s, transform 0.5s;
+}
+.projectlist div i{
+  font-size: 50px;
+  margin-bottom: 30px;
+}
+.projectlist div h2{
+  font-size: 30px;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+.projectlist div a{
+  text-decoration: none;
+  color: #fff;
+  font-size: 12px;
+  margin-top: 20px;
+  display: inline-block;
+}
+.projectlist div:hover{
+  background: #070;
+  transform: translateY(-10px);
+}
+
+/* -- --contact-- -- */
+.contactleft{
+  flex-basis: 35%;
+}
+.contactright{
+  flex-basis: 60%;
+}
+.contactleft p{
+  margin-top: 30px;
+}
+.contactleft i{
+  color: #070;
+  margin-right: 15px;
+  font-size: 25px;
+}
+.socialicons{
+  margin-top: 30px;
+}
+.socialicons a{
+  text-decoration: none;
+  font-size: 30px;
+  margin-right: 15px;
+  color: #ababab;
+  display: inline-block;
+  transition: transform 0.5s;
+}
+.socialicons a:hover{
+  color: #070;
+  transform: translateY(-5px);
+}
+.btn.btn2{
+  display: inline-block;
+  background: #070;
+}
+.contactright form{
+  width: 100%;
+}
+form input, form textarea{
+  width: 100%;
+  border: 0;
+  outline: none;
+  background: #262626;
+  padding: 15px;
+  margin: 15px 0;
+  color: #fff;
+  font-size: 18px;
+  border-radius: 6px;
+}
+form .btn2{
+  padding: 14px 60px;
+  font-size: 18px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+nav .fa-solid{
+  display: none;
+}
+
+#login-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10000;
+}
+
+#login-video {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#login-box {
+    position: relative;
+    z-index: 2;
+    background: rgba(0,0,0,0.75);
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    width: 320px;
+    color: #fff;
+    border: 2px solid #0a0;
+}
+
+#login-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    background: #111;
+    color: white;
+    border-radius: 5px;
+}
+
+#login-box button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: #070;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+#login-box span {
+    color: #0f0;
+    cursor: pointer;
+}
+
+
+#register-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 20000;
+}
+
+#register-box {
+    background: #111;
+    border: 2px solid #0a0;
+    padding: 30px;
+    border-radius: 10px;
+    width: 320px;
+    text-align: center;
+    color: white;
+}
+
+#register-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    background: #222;
+    color: white;
+    border-radius: 6px;
+}
+
+#register-box button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: #070;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+#register-box .close-btn {
+    background: #900;
+}
+
+#main-content {
+    position: relative;
+    z-index: 1;
+}
+
+
+@media only screen and (max-width: 600px){
+  body{
+    background-image: url(phonebg.jpg);
+  }
+  .headertext{
+    margin-top: 100%;
+    font-size: 16px;
+  }
+  .headertext h1{
+    font-size: 30px;
+  }
+  nav .fa-solid{
+    display: block;
+    font-size: 25px;
+  }
+  nav ul{
+    background: #070;
+    position: fixed;
+    top: 0;
+    right: -200px;
+    width: 200px;
+    height: 100vh;
+    padding-top: 50px;
+    margin: 0;
+    padding-left: 0;
+    padding-right: 0;
+    z-index: 2;
+  }
+  nav ul li{
+    display: block;
+    margin: 25px;
+  }
+  nav ul .fa-solid{
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    cursor: pointer;
+  }
+  .subtitle{
+    font-size: 40px;
+  }
+  .aboutcol1, .aboutcol2{
+    flex-basis: 100%;
+  }
+  .aboutcol1{
+    margin-bottom: 30px;
+  }
+  .aboutcol2{
+    font-size: 14px;
+  }
+  .tablinks{
+    font-size: 16px;
+    margin-right: 20px;
+    margin: 10px 20px;
+  }
+  .contactleft, .contactright{
+    flex-basis: 100%;
+  }
+}
+
+.video-mobile {
+    display: none;
+}
+
+
+.video-desktop {
+    display: block;
+}
+
+
+@media only screen and (max-width: 600px) {
+
+    
+    .video-desktop {
+        display: none;
+    }
+    .video-mobile {
+        display: block;
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        top: 0;
+        left: 0;
+    }
+
+    
+    #login-box {
+        width: 85%;
+        padding: 25px;
+        border-radius: 10px;
+        background: rgba(0, 0, 0, 0.75);
+        border: 2px solid #0a0;
+    }
+
+    #login-box h2 {
+        font-size: 22px;
+    }
+
+    #login-box input {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    #login-box button {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    #login-box span {
+        display: inline-block;
+        margin-top: 10px;
+        font-size: 14px;
+    }
+
+    
+    #register-box {
+        width: 85%;
+        padding: 25px;
+        border-radius: 10px;
+        background: #111;
+        border: 2px solid #0a0;
+    }
+
+    #register-box h2 {
+        font-size: 22px;
+    }
+
+    #register-box input {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    #register-box button {
+        padding: 10px;
+        font-size: 14px;
+    }
+}
+
+  

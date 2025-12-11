@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abamonga Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/42cbd6def4.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  
+  <!-- LOGIN  -->
+<div id="login-container">
+
+    <video autoplay muted loop id="login-video" class="video-desktop">
+    <source src="bgvid.mp4" type="video/mp4">
+    </video>
+    
+    <video autoplay muted loop id="login-video-mobile" class="video-mobile">
+    <source src="2.mp4" type="video/mp4">
+    </video>
+
+    <div id="login-box">
+        <h2>Welcome</h2>
+        <input id="login-user" type="text" placeholder="Username">
+        <input id="login-pass" type="password" placeholder="Password">
+        <button onclick="login()">Login</button>
+        <p>Don't have an account? <span onclick="openRegister()">Register here</span></p>
+        <p id="auth-msg"></p>
+    </div>
+
+</div>
+
+<!-- REGISTER -->
+<div id="register-modal">
+    <div id="register-box">
+        <h2>Create Account</h2>
+        <input id="reg-user" type="text" placeholder="Create Username">
+        <input id="reg-pass" type="password" placeholder="Create Password">
+        <button onclick="register()">Register</button>
+        <button class="close-btn" onclick="closeRegister()">Close</button>
+    </div>
+</div>
+
+<!-- site content -->
+
+<div id="main-content" style="display:none;">
+  
+<div id="header">
+  <div class="container">
+    <nav>
+      <img src="logo.png" class="logo">
+      <ul id="sidemenu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Me</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a href="#">Contact</a></li>
+        <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+      </ul>
+      <i class="fa-solid fa-list" onclick="openmenu()"></i>
+    </nav>
+    <div class="headertext">
+      <p>Writer</p>
+      <h1>I am <span>Patrick</span> Gian from the lands unknown, and I welcome<span> thee to my domain.</span></h1>
+    </div>
+  </div>
+</div>
+
+<!-- --about-- -->
+
+<div id="about">
+  <div class="container">
+    <div class="row">
+      <div class="aboutcol1">
+        <img src="user.jpg">
+      </div>
+      <div class="aboutcol2">
+        <h1 class="subtitle">About Me</h1>
+        <p>I am Patrick Gian Bahil Abamonga, aged 19. <br>
+        I am a student currently enrolled in Caraga State University-Cabadbaran Campus <br> 
+        where I study under the Bachelor of Science in Information Technology. <br> My hobbies are playing video games, writing stories, and reading books.</p>
+        
+        <div class="tabtitles">
+          <p class="tablinks activelink" onclick="opentab('skills')">Skills</p>
+          <p class="tablinks" onclick="opentab( 'interest')">Interest</p>
+          <p class="tablinks" onclick="opentab( 'education')">Education</p>
+        </div>
+        <div class="tabcont activetab" id="skills">
+          <ul>
+            <li><span>Writing</span><br>Making Stories in Fantasy, Horror (Cosmic-Horror) and Mystery Genres</li>
+            <li><span>Gaming</span><br>Mastering game mechanics</li>
+            <li><span>Tinkering</span><br>Opening and messing whatever is inside a machine</li>
+          </ul>
+        </div>
+        <div class="tabcont" id="interest">
+          <ul>
+            <li><span>Reading</span><br>I loved reading stories with varying genres. Though, my favorite ones belong in the Fantasy and Mystery genre.</li>
+            <li><span>Gaming</span><br>Playing games is sort of my hobby and as well as my pastime. The games I play vary on what I see as fun and interesting. Though may favorites ones are: Resident Evil, Monster Hunter, Legend of Zelda, Xenoblade Chronicles, Metal Gear Solid, Tsukihime, Nier series, and The Witcher</li>
+            <li><span>Writing</span><br>Personally I liked writing stories as well. Inspired by what I read when I was a kid, I set out into the world of story writing. Although, I don't really publish my works.</li>
+          </ul>
+        </div>
+        <div class="tabcont" id="education">
+          <ul>
+            <li><span>2012-2019</span><br>Kindergarten and Elementary pupil at Magallanes Central Elementary School</li>
+            <li><span>2019-2025</span><br>High School Student at Magallanes National High School</li>
+            <li><span>2025-???</span><br>1st year BSIT Student at CSUCC</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- --Projects-- -->
+
+<div id="projects">
+  <div class="container">
+    <h1 class="subtitle">My Projects</h1>
+    <div class="projectlist">
+      <div>
+        <i class="fa-solid fa-globe"></i>
+        <h2>Millennium Eternal</h2>
+        <p>Type: Novel <br>
+        Genre: Tragedy, Fantasy, Sci-fi, Horror <br>
+        Status: Work-in-progress</p>
+        <a href="#">See details</a>
+      </div>
+      <div>
+        <i class="fa-solid fa-explosion"></i>
+        <h2>Black Sheep</h2>
+        <p>Type: Novel <br>
+        Genre: Horror, Urban Fantasy, Psychological, Action <br>
+        Status: Work-in-progress</p>
+        <a href="#">See details</a>
+      </div>
+      <div>
+        <i class="fa-solid fa-shield"></i>
+        <h2>Legends Untold</h2>
+        <p>Type: Novel <br>
+        Genre: Legend, Fantasy, Tragedy, Drama <br>
+        Status: Work-in-progress</p>
+        <a href="#">See details</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- --contact-- -->
+<div id="contact">
+  <div class="container">
+    <div class="row">
+      <div class="contactleft">
+        <h1 class="subtitle">Contact Me</h1>
+        <p><i class="fa-regular fa-paper-plane"></i> sevennights742@gmail.com</p>
+        <p><i class="fa-solid fa-mobile"></i> 099xxxxxxxx</p>
+        <div class="socialicons">
+          <a href="https://www.facebook.com/patrickgian.abamonga"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+      </div>
+      <div class="contactright">
+        <form>
+          <input type="text" name="Name" placeholder="Your name" required>
+          <input type="email" name="email" placeholder="Your Email" required>
+          <textarea name="Message" rows="6"placeholder="Your Message"></textarea>
+          <button type="submit" class="btn btn2">Submit</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<script>
+
+// login functions //
+
+function register() {
+    let u = document.getElementById("reg-user").value.trim();
+    let p = document.getElementById("reg-pass").value.trim();
+
+    if (!u || !p) {
+        alert("Please fill all fields.");
+        return;
+    }
+
+    if (localStorage.getItem("user_"+u)) {
+        alert("Username already exists!");
+        return;
+    }
+
+    localStorage.setItem("user_"+u, p);
+    alert("Registered successfully! You may now login.");
+    closeRegister();
+}
+
+function login() {
+    let u = document.getElementById("login-user").value.trim();
+    let p = document.getElementById("login-pass").value.trim();
+
+    if (localStorage.getItem("user_"+u) === p) {
+        localStorage.setItem("loggedInUser", u);
+        showSite();
+    } else {
+        document.getElementById("auth-msg").innerText = "Invalid login.";
+    }
+}
+
+function logout() {
+    localStorage.removeItem("loggedInUser");
+    location.reload();
+}
+
+function showSite() {
+    document.getElementById("login-container").style.display = "none";
+    document.getElementById("main-content").style.display = "block";
+
+    let nav = document.querySelector("nav ul");
+    let logoutBtn = document.createElement("li");
+    logoutBtn.innerHTML = `<a href="#" onclick="logout()">Logout</a>`;
+    nav.appendChild(logoutBtn);
+}
+
+function openRegister() {
+    document.getElementById("register-modal").style.display = "flex";
+}
+
+function closeRegister() {
+    document.getElementById("register-modal").style.display = "none";
+}
+
+window.onload = () => {
+    if (localStorage.getItem("loggedInUser")) {
+        showSite();
+    }
+};
+</script>
+
+<script>
+  
+  var tabhlinks = document.getElementsByClassName("tablinks");
+  var tabcontents = document.getElementsByClassName("tabcont");
+  
+  function opentab(tabname){
+    for(tabhlink of tabhlinks){
+      tabhlink.classList.remove("activelink");
+    }
+    for(tabcontent of tabcontents){
+      tabcontent.classList.remove("activetab");
+    }
+    event.currentTarget.classList.add("activelink");
+    document.getElementById(tabname).classList.add("activetab");
+  }
+  
+</script>
+  
+  <script>
+    
+    var sidemeu = document.getElementById("sidemenu");
+    
+    function openmenu(){
+      sidemeu.style.right = "0";
+    }
+    function closemenu(){
+      sidemeu.style.right = "-200px";
+    }
+    
+  </script>
+  
+</body>
+</html>
